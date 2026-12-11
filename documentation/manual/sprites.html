@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Introduction - Vesgueto Engine</title>
+
+    <link rel="stylesheet" href="../documentation.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="documentation-header">
+
+        <div class="documentation-header-container">
+
+            <a href="../../index.html" class="documentation-logo">
+
+                <img
+                    src="../../assets/vesgueto_engine_icon.png"
+                    alt="Vesgueto Engine Logo"
+                >
+
+                <span>VESGUETO ENGINE</span>
+
+            </a>
+
+            <nav class="documentation-navigation">
+
+                <a href="../../index.html">Home</a>
+                <a href="../index.html">Documentation</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main class="documentation-layout">
+
+        <!-- Sidebar -->
+
+        <aside class="documentation-sidebar">
+
+            <div class="documentation-search">
+
+                <input
+                    type="text"
+                    placeholder="Search documentation..."
+                >
+
+            </div>
+
+            <nav class="documentation-menu">
+
+                <!-- Manual -->
+
+                <div class="documentation-category">
+
+                    <h2>MANUAL</h2>
+
+                    <a href="introduction.html">Introduction</a>
+                    <a href="getting-started.html">Getting Started</a>
+                    <a href="editor-overview.html">Editor Overview</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="scenes.html">Working with Scenes</a>
+                    <a href="sprites.html">Managing Sprites</a>
+                    <a href="../license.html">License</a>
+
+                </div>
+
+                <!-- API Reference -->
+
+                <div class="documentation-category">
+
+                    <h2>API REFERENCE</h2>
+
+                    <a href="../index.html#core">Core</a>
+                    <a href="../index.html#window">Window</a>
+                    <a href="../index.html#timer">Timer</a>
+                    <a href="../index.html#input">Input</a>
+                    <a href="../index.html#scene">Scene</a>
+                    <a href="../index.html#object">Object</a>
+                    <a href="../index.html#renderer">Renderer</a>
+                    <a href="../index.html#camera">Camera</a>
+                    <a href="../index.html#sprite">Sprite</a>
+                    <a href="../index.html#texture">Texture</a>
+                    <a href="../index.html#animation">Animation</a>
+
+                </div>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+    <main class="documentation-content">
+
+        <h1>MANAGING SPRITES</h1>
+
+        <p class="documentation-description">
+            Learn how to import, organize, and use sprites
+            in your Vesgueto Engine projects.
+        </p>
+
+        <section class="documentation-section">
+
+            <h2>Supported Image Format</h2>
+
+            <p>
+                Vesgueto Engine currently supports PNG images
+                for sprite importing. This format provides
+                everything needed to create a variety of
+                visual elements for your 2D games.
+            </p>
+
+            <p>
+                PNG images also support alpha transparency,
+                allowing you to use transparent backgrounds
+                and create sprites with different levels
+                of opacity.
+            </p>
+
+        </section>
+
+        <section class="documentation-section">
+
+            <h2>Library Sprites</h2>
+
+            <p>
+                To use your images in the editor, you first
+                need to add a folder containing your sprite
+                files to Library Sprites.
+            </p>
+
+            <p>
+                Library Sprites is a global image library
+                that organizes and filters the available
+                image files, making them accessible
+                throughout your project.
+            </p>
+
+        </section>
+
+        <section class="documentation-section">
+
+            <h2>Current Sprites</h2>
+
+            <p>
+                After adding a folder to Library Sprites,
+                the available images are displayed in
+                Current Sprites.
+            </p>
+
+            <p>
+                This allows you to browse the available
+                sprites and choose which images you want
+                to use in your game objects.
+            </p>
+
+        </section>
+
+        <section class="documentation-section">
+
+            <h2>Adding Sprites to GameObjects</h2>
+
+            <p>
+                To assign a sprite to an object, select
+                a GameObject and access the Sprites section
+                in the Inspector.
+            </p>
+
+            <p>
+                From there, you can choose an image available
+                in Current Sprites and use it as part of
+                your object's visual representation.
+            </p>
+
+        </section>
+
+        <section class="documentation-section">
+
+            <h2>Global Sprite Library</h2>
+
+            <p>
+                Library Sprites is currently shared across
+                all entities in the project. This means
+                different GameObjects can access the same
+                collection of available sprites.
+            </p>
+
+            <p>
+                For example, in a cooperative game, Player 1
+                and Player 2 can use images from the same
+                sprite library without requiring you to
+                add the same library separately to each
+                GameObject.
+            </p>
+
+            <p>
+                This shared approach makes sprite management
+                simpler and helps maintain a consistent
+                collection of visual resources throughout
+                your project.
+            </p>
+
+        </section>
+
+    </main>
+
+
+</body>
+
+</html>

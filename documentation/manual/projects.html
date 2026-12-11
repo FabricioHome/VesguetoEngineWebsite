@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Introduction - Vesgueto Engine</title>
+
+    <link rel="stylesheet" href="../documentation.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="documentation-header">
+
+        <div class="documentation-header-container">
+
+            <a href="../../index.html" class="documentation-logo">
+
+                <img
+                    src="../../assets/vesgueto_engine_icon.png"
+                    alt="Vesgueto Engine Logo"
+                >
+
+                <span>VESGUETO ENGINE</span>
+
+            </a>
+
+            <nav class="documentation-navigation">
+
+                <a href="../../index.html">Home</a>
+                <a href="../index.html">Documentation</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main class="documentation-layout">
+
+        <!-- Sidebar -->
+
+        <aside class="documentation-sidebar">
+
+            <div class="documentation-search">
+
+                <input
+                    type="text"
+                    placeholder="Search documentation..."
+                >
+
+            </div>
+
+            <nav class="documentation-menu">
+
+                <!-- Manual -->
+
+                <div class="documentation-category">
+
+                    <h2>MANUAL</h2>
+
+                    <a href="introduction.html">Introduction</a>
+                    <a href="getting-started.html">Getting Started</a>
+                    <a href="editor-overview.html">Editor Overview</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="scenes.html">Working with Scenes</a>
+                    <a href="sprites.html">Managing Sprites</a>
+                    <a href="../license.html">License</a>
+
+                </div>
+
+                <!-- API Reference -->
+
+                <div class="documentation-category">
+
+                    <h2>API REFERENCE</h2>
+
+                    <a href="../index.html#core">Core</a>
+                    <a href="../index.html#window">Window</a>
+                    <a href="../index.html#timer">Timer</a>
+                    <a href="../index.html#input">Input</a>
+                    <a href="../index.html#scene">Scene</a>
+                    <a href="../index.html#object">Object</a>
+                    <a href="../index.html#renderer">Renderer</a>
+                    <a href="../index.html#camera">Camera</a>
+                    <a href="../index.html#sprite">Sprite</a>
+                    <a href="../index.html#texture">Texture</a>
+                    <a href="../index.html#animation">Animation</a>
+
+                </div>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+
+        <main class="documentation-content">
+
+            <h1>PROJECTS</h1>
+
+            <p class="documentation-description">
+                Learn how to create, open, and organize your game
+                projects in Vesgueto Engine.
+            </p>
+
+            <section class="documentation-section">
+
+                <h2>Project Manager</h2>
+
+                <p>
+                    When you launch Vesgueto Engine, the Project Manager
+                    window is displayed. From here, you can create new
+                    projects or open previously created ones.
+                </p>
+
+                <p>
+                    Currently, Vesgueto Engine supports 2D game projects
+                    only. 3D project support is planned for future
+                    development.
+                </p>
+
+            </section>
+
+            <section class="documentation-section">
+
+                <h2>Creating a Project</h2>
+
+                <p>
+                    Creating a project is simple. The Project Manager
+                    allows you to choose a name for your game project
+                    and select a folder where it will be saved.
+                </p>
+
+                <p>
+                    Choose a suitable location on your computer so
+                    you can easily find and access your project later.
+                    Once created, the project will be ready to open
+                    through the Project Manager.
+                </p>
+
+            </section>
+
+            <section class="documentation-section">
+
+                <h2>Recent Projects</h2>
+
+                <p>
+                    The Project Manager automatically adds recently
+                    opened projects to the Recent Projects list.
+                    This makes it easier to return to your work
+                    without having to locate the project folder
+                    every time.
+                </p>
+
+                <p>
+                    Simply select a project from the list to open it.
+                </p>
+
+            </section>
+
+            <section class="documentation-section">
+
+                <h2>Project File Structure</h2>
+
+                <p>
+                    Vesgueto Engine uses separate files to organize
+                    different parts of your project. The main project
+                    is stored in a .vge file, while each scene is
+                    stored independently in a .scene file.
+                </p>
+
+                <p>
+                    Keeping scenes in separate files helps maintain
+                    a more organized project structure and makes
+                    individual scene files easier to manage and
+                    recover if a file becomes corrupted.
+                </p>
+
+                <p>
+                    Animation data is stored in .vgaction files.
+                    Each entity has its own animation file, organized
+                    inside a folder associated with its scene.
+                </p>
+
+                <p>
+                    For example:
+                </p>
+
+                <pre><code>Assets/
+└── Animations/
+    └── SceneName/
+        └── Player.vgaction</code></pre>
+
+            </section>
+
+            <section class="documentation-section">
+
+                <h2>Automatic File Organization</h2>
+
+                <p>
+                    Vesgueto Engine automatically organizes certain
+                    project files into predefined folders. This helps
+                    keep resources separated and makes the project
+                    easier to navigate.
+                </p>
+
+                <p>
+                    Currently, animation files are organized under
+                    Assets/Animations, while script files are stored
+                    inside Assets/Logic.
+                </p>
+
+                <p>
+                    The engine is currently being developed with a
+                    Python scripting environment. Your scripts will
+                    be stored in the Assets/Logic directory.
+                </p>
+
+                <p>
+                    At the moment, manually choosing a custom
+                    save location for these files is not supported.
+                    The engine manages their organization
+                    automatically.
+                </p>
+
+                <p>
+                    We understand that having more control over
+                    file locations can be useful. Custom file
+                    organization options are planned for future
+                    development.
+                </p>
+
+            </section>
+
+        </main>
+
+
+</body>
+
+</html>

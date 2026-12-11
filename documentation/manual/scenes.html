@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Introduction - Vesgueto Engine</title>
+
+    <link rel="stylesheet" href="../documentation.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="documentation-header">
+
+        <div class="documentation-header-container">
+
+            <a href="../../index.html" class="documentation-logo">
+
+                <img
+                    src="../../assets/vesgueto_engine_icon.png"
+                    alt="Vesgueto Engine Logo"
+                >
+
+                <span>VESGUETO ENGINE</span>
+
+            </a>
+
+            <nav class="documentation-navigation">
+
+                <a href="../../index.html">Home</a>
+                <a href="../index.html">Documentation</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main class="documentation-layout">
+
+        <!-- Sidebar -->
+
+        <aside class="documentation-sidebar">
+
+            <div class="documentation-search">
+
+                <input
+                    type="text"
+                    placeholder="Search documentation..."
+                >
+
+            </div>
+
+            <nav class="documentation-menu">
+
+                <!-- Manual -->
+
+                <div class="documentation-category">
+
+                    <h2>MANUAL</h2>
+
+                    <a href="introduction.html">Introduction</a>
+                    <a href="getting-started.html">Getting Started</a>
+                    <a href="editor-overview.html">Editor Overview</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="scenes.html">Working with Scenes</a>
+                    <a href="sprites.html">Managing Sprites</a>
+                    <a href="../license.html">License</a>
+
+                </div>
+
+                <!-- API Reference -->
+
+                <div class="documentation-category">
+
+                    <h2>API REFERENCE</h2>
+
+                    <a href="../index.html#core">Core</a>
+                    <a href="../index.html#window">Window</a>
+                    <a href="../index.html#timer">Timer</a>
+                    <a href="../index.html#input">Input</a>
+                    <a href="../index.html#scene">Scene</a>
+                    <a href="../index.html#object">Object</a>
+                    <a href="../index.html#renderer">Renderer</a>
+                    <a href="../index.html#camera">Camera</a>
+                    <a href="../index.html#sprite">Sprite</a>
+                    <a href="../index.html#texture">Texture</a>
+                    <a href="../index.html#animation">Animation</a>
+
+                </div>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+
+    <main class="documentation-content">
+
+        <h1>WORKING WITH SCENES</h1>
+
+        <p class="documentation-description">
+            Learn how scenes work in Vesgueto Engine and how
+            they help you organize different parts of your game.
+        </p>
+
+        <section class="documentation-section">
+
+            <h2>Understanding Scenes</h2>
+
+            <p>
+                A scene represents a specific part of your game.
+                It can be used to create game levels, menus,
+                interfaces, HUDs, and other game environments.
+            </p>
+
+            <p>
+                Each scene is stored independently, allowing
+                developers to organize their projects into
+                separate and manageable sections.
+            </p>
+
+        </section>
+
+        <section class="documentation-section">
+
+            <h2>Creating Scenes</h2>
+
+            <p>
+                You can create new scenes whenever you need
+                through the Scene Manager. Each new scene is
+                automatically created as a separate .scene file
+                inside the project's Assets/Scenes directory.
+            </p>
+
+            <p>
+                For example, a newly created scene may be named
+                NovaCena.scene. You can organize your project
+                by creating different scenes for different
+                parts of your game.
+            </p>
+
+        </section>
+
+        <section class="documentation-section">
+
+            <h2>The Main Scene</h2>
+
+            <p>
+                When a new project is created, Vesgueto Engine
+                automatically generates a default scene named
+                MainScene. This scene can be renamed whenever
+                necessary.
+            </p>
+
+            <p>
+                Every project must contain at least one scene.
+                If your project has only one scene, removing it
+                will clear its contents and rename it to Untitled
+                instead of deleting the scene itself.
+            </p>
+
+        </section>
+
+        <section class="documentation-section">
+
+            <h2>Scene Objects</h2>
+
+            <p>
+                In the current version 0.9, scenes support
+                Camera and GameObject entities. These objects
+                form the foundation for building and organizing
+                your game environments.
+            </p>
+
+        </section>
+
+        <section class="documentation-section">
+
+            <h2>Saving Scenes</h2>
+
+            <p>
+                Scene changes are saved together with the project.
+                You can save your work by pressing Ctrl + S
+                or selecting File > Save Project from the
+                main menu.
+            </p>
+
+            <p>
+                The project configuration file uses the .vge
+                extension. Project settings can also be saved
+                separately through the Save Project Settings
+                option, which updates the project configuration
+                without saving the current scene.
+            </p>
+
+            <p>
+                When using Save Project, both the current scene
+                and project configuration are saved.
+            </p>
+
+        </section>
+
+        <section class="documentation-section">
+
+            <h2>Scenes as User Interfaces</h2>
+
+            <p>
+                Scenes are not limited to game levels. Vesgueto
+                Engine also allows scenes to be used as user
+                interface layers, such as menus and HUDs.
+            </p>
+
+            <p>
+                The engine provides an overlay scene system
+                that allows a scene to function as a user
+                interface without requiring a traditional
+                Canvas workflow.
+            </p>
+
+        </section>
+
+        <section class="documentation-section">
+
+            <h2>Linking Objects Between Scenes</h2>
+
+            <p>
+                You can also use objects from other scenes
+                without having to recreate or manually insert
+                everything into the current scene.
+            </p>
+
+            <p>
+                This allows developers to reuse existing
+                objects and organize their game content
+                across multiple scenes.
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
